@@ -70,11 +70,11 @@ Termux'u güvenilir/resmî dağıtım kanalından kurun. Termux içinde:
 ```bash
 pkg update && pkg upgrade -y
 pkg install -y python git
-git clone https://github.com/KULLANICI_ADINIZ/REPO_ADINIZ.git
-cd REPO_ADINIZ
+git clone https://github.com/EARMS-TR/QRB-OSINT.git
+cd QRB-OSINT
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python qrb_osint.py
+python qrb.py
 ```
 
 `KULLANICI_ADINIZ` ve `REPO_ADINIZ` alanlarını GitHub kullanıcı adınız ve depo adınızla değiştirin. Depoyu henüz GitHub'a yüklemediyseniz `git clone` yerine proje klasörünü Termux'a aktarabilirsiniz.

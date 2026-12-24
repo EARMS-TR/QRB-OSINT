@@ -119,9 +119,9 @@ Windows'ta `python` yerine `py`, Linux/Termux'ta `python3` gerekebilir.
 - Bu sürüm analiz geçmişini yalnızca program çalıştığı sürece bellekte tutar.
 - Program güvenlik açığı tarayıcısı veya penetrasyon testi aracı değildir.
 
-### QRB OSINT Ana Menü
+## 📸 Ekran Görüntüsü
 
-![QRB OSINT Menü](Qrb-Menü.jpg)
+![QRB OSINT](Qrb-Menü.jpg)
 
 ## Proje yapısı
 
